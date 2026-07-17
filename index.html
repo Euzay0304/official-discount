@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Site</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Meu Primeiro Site</h1>
+    <nav>
+        <a href="#">Início</a>
+        <a href="#">Sobre</a>
+        <a href="#">Contato</a>
+    </nav>
+</header>
+<section class="busca">
+
+    <h2>Encontre sua oferta</h2>
+
+    <input 
+        type="text" 
+        id="pesquisa" 
+        placeholder="Digite uma categoria..."
+    >
+
+    <button onclick="buscarOferta()">
+        Pesquisar
+    </button>
+
+</section>
+
+<section class="hero">
+    <h2>Bem-vindo!</h2>
+    <p>Este site está sendo criado do zero.</p>
+
+    <button id="botao">
+        Clique aqui
+    </button>
+</section>
+
+<section class="ofertas">
+
+    <h2>Ofertas em destaque</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Loja Online</h3>
+            <p>20% de desconto em produtos selecionados.</p>
+           <button onclick="copiarCupom('DESCONTO20')">
+    Copiar cupom
+</button>
+        </div>
+
+
+        <div class="card">
+            <h3>Eletrônicos</h3>
+            <p>Ofertas especiais em tecnologia.</p>
+            <button onclick="copiarCupom('TECH50')">
+    Copiar cupom
+</button>
+        </div>
+
+
+        <div class="card">
+            <h3>Moda</h3>
+            <p>Promoções de até 50% de desconto.</p>
+            <button onclick="copiarCupom('MODA30')">
+    Copiar cupom
+</button>
+        </div>
+
+    </div>
+
+<section class="categorias">
+
+    <h2>Categorias</h2>
+
+    <div class="categoria-lista">
+
+        <div class="categoria">
+            🛒
+            <h3>Supermercados</h3>
+        </div>
+
+        <div class="categoria">
+            💻
+            <h3>Eletrônicos</h3>
+        </div>
+
+        <div class="categoria">
+            👕
+            <h3>Moda</h3>
+        </div>
+
+        <div class="categoria">
+            ✈️
+            <h3>Viagens</h3>
+        </div>
+
+        <div class="categoria">
+            🍔
+            <h3>Restaurantes</h3>
+        </div>
+
+    </div>
+
+</section></section><script src="script.js"></script>
+
+</body>
+</html>
